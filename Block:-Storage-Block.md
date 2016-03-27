@@ -9,7 +9,7 @@ There is also a whitelist and blocklist option to only allow or forbid some item
 When breaking the Storage Block, the items that it holds persist, so you won't lose any of your items.
 
 
-## Types of Storage Disks
+## Types of Storage Blocks
 
 |Type|Max items|
 |----|-------|
