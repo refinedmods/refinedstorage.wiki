@@ -10,4 +10,4 @@ The mod is not only used to get access to items in one handy interface, but also
 
 ## Getting Started
 
-Check the Getting Started section to get started using the mod!
+Check the [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started) section to get started using the mod!
