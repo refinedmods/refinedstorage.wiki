@@ -2,6 +2,8 @@
 
 Welcome to the Refined Storage wiki!
 
+**This wiki applies to Refined Storage version 0.5.**
+
 ## Goal
 
 Refined Storage gives players access to all their items at once. These items are stored safely in one of the many storage capabilities the mod offers.
