@@ -7,3 +7,14 @@ A (negative or positive) priority can be chosen (where a bigger priority gets hi
 There is also a whitelist and blocklist option to only allow or forbid some items from entering the Storage Block.
 
 When breaking the Storage Block, the items that it holds persist, so you won't lose any of your items.
+
+
+## Types of Storage Disks
+
+|Type|Max items|
+|----|-------|
+|1k Storage Block|1000 items|
+|4k Storage Block|4000 items|
+|16k Storage Block|16000 items|
+|64k Storage Block|64000 items|
+|Creative Storage Block|Infinite items|
