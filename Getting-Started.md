@@ -2,7 +2,8 @@
 
 ## Items required
 
-A big amount of iron and quartz is required throughout the mod. A decent amount of diamonds and gold is also required for some items.
+A big amount of iron and quartz is required throughout the mod.
+A decent amount of diamonds and gold is also required for some items.
 
 ## A minimal setup
 
