@@ -1,2 +1,17 @@
 # Getting Started
-TBD
+
+## Items required
+
+A decent amount of diamonds and gold is required.
+A big amount of iron and quartz is required throughout the mod.
+
+## A minimal setup
+
+Craft following blocks (in order) to have a minimal setup:
+- 1x Controller
+- 1x Solderer
+- 1x Grid
+- 1x Disk Drive
+- 1x Storage Disk
+
+You can connect these machines with Cable, but you can also just place them next to each other in any direction (they just have to be touching each other).
