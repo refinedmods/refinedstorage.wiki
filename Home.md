@@ -2,8 +2,12 @@
 
 Welcome to the Refined Storage wiki!
 
+## Goal
+
 Refined Storage gives players access to all their items at once. These items are stored safely in one of the many storage capabilities the mod offers.
 
 The mod is not only used to get access to items in one handy interface, but also to manipulate items and blocks in the world and from the system.
+
+## Getting Started
 
 Check the Getting Started section to get started using the mod!
