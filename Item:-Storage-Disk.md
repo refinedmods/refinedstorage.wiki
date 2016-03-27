@@ -6,7 +6,7 @@ It has to be put in a Disk Drive.
 
 ## Types of Storage Disks
 
-|Type|Storage|
+|Type|Max items|
 |----|-------|
 |1k Storage Disk|1000 items|
 |4k Storage Disk|4000 items|
