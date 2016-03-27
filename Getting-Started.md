@@ -15,3 +15,9 @@ Craft following blocks (in order) to have a minimal setup:
 - 1x Storage Disk
 
 You can connect these machines with Cable, but you can also just place them next to each other in any direction (they just have to be touching each other).
+
+## How to learn this mod
+
+Read up about the blocks needed for the minimal setup.
+
+After that, a readthrough of all the wiki pages is recommended.
