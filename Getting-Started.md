@@ -13,7 +13,7 @@ Craft following blocks (in order) to have a minimal setup:
 - 1x Solderer
 - 1x Grid
 - 1x Disk Drive
-- 1x Storage Disk
+- 1x 1k Storage Disk
 
 You can connect these machines with Cable, but you can also just place them next to each other in any direction (they just have to be touching each other).
 
