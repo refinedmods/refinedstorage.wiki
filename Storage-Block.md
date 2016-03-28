@@ -1,6 +1,6 @@
 # Storage Block
 
-The Storage Block is a block that provides the system with storage. It is similar to Storage Disks, but can be placed in the world.
+The Storage Block is a block that provides the system with storage. It is similar to [Storage Disks](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk), but can be placed in the world.
 
 A (negative or positive) priority can be chosen (where a bigger priority gets higher precedence to place items in).
 
