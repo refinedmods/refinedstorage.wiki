@@ -9,13 +9,13 @@ A decent amount of diamonds and gold is also required for some items.
 ## A minimal setup
 
 Craft following blocks (in order) to have a minimal setup:
-- 1x Controller
-- 1x Solderer
-- 1x Grid
-- 1x Disk Drive
-- 1x 1k Storage Disk
+- 1x [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
+- 1x [Solderer]https://github.com/raoulvdberge/refinedstorage/wiki/Solderer)
+- 1x [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid)
+- 1x [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive)
+- 1x [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
 
-You can connect these machines with Cable, but you can also just place them next to each other in any direction (they just have to be touching each other).
+You can connect these machines with [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable), but you can also just place them next to each other in any direction (they just have to be touching each other).
 
 ## How to learn this mod
 
