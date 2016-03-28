@@ -20,6 +20,7 @@
 - [Crafting Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Grid)
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
 - [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer)
+- [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
 
 **Items**
 
