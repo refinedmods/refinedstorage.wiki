@@ -2,7 +2,7 @@
 
 A Storage Disk is an item where items from the storage system are stored on.
 
-It has to be put in a Disk Drive.
+It has to be put in a [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive).
 
 ## Types of Storage Disks
 
