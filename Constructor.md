@@ -1,7 +1,7 @@
 # Constructor
 
-The Constructor can place items from the system in the world.
+The Constructor places items from the storage system in the world in front of the block.
 
-Of course, one has to choose a placeable item and no other blocks can be in the way (except fluids).
+Of course, one has to first choose a placeable item in the Constructor's GUI.
 
-The item that has to be placed can be chosen to be NBT and damage sensitive from the system.
+No other blocks can be in front of the Constructor (except fluids) and it should be possible for the block to be placed (for example: saplings need dirt).
