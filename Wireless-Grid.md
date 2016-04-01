@@ -12,3 +12,4 @@ Sometimes, the Wireless Grid stays gray. To enable it make sure that:
 - The Wireless Grid is bound to a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
 - That you are in range of the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
 - The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) block is still in the world on the place where you bound it to
+- You are in the same dimension as your [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
