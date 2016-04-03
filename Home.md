@@ -2,9 +2,7 @@
 
 Welcome to the Refined Storage wiki!
 
-**This wiki applies to the (as of now unreleased) Refined Storage version 0.5.**
-
-**Go to the CurseForge project page if you need documentation for version 0.4.x.**
+**This wiki applies to Refined Storage version 0.5.**
 
 ## About
 
