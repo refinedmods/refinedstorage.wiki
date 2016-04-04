@@ -6,6 +6,7 @@
 **Blocks**
 
 - [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
+- [Creative Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Controller)
 - [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable)
 - [Constructor](https://github.com/raoulvdberge/refinedstorage/wiki/Constructor)
 - [Destructor](https://github.com/raoulvdberge/refinedstorage/wiki/Destructor)
