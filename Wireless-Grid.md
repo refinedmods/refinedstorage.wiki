@@ -13,3 +13,13 @@ Sometimes, the Wireless Grid stays gray. To enable it make sure that:
 - That you are in range of the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
 - The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) block is still in the world on the place where you bound it to
 - You are in the same dimension as your [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
+
+## Energy Behavior
+
+The Wireless Grid draws energy on following actions:
+
+|Action|RF|
+|------|------|
+|Opening the Wireless Grid|30 RF|
+|Pulling an item from storage|3 RF|
+|Pushing an item to storage|3 RF|
