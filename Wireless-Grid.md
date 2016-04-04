@@ -18,7 +18,7 @@ Sometimes, the Wireless Grid stays gray. To enable it make sure that:
 
 The Wireless Grid draws energy on following actions:
 
-|Action|RF|
+|Action|Amount of RF drawed|
 |------|------|
 |Opening the Wireless Grid|30 RF|
 |Pulling an item from storage|3 RF|
