@@ -32,3 +32,4 @@
 - [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part)
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
+- [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
