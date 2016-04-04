@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/raoulvdberge/refinedstorage/wiki)
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
+- [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.9/CHANGELOG.md)
 
 **Blocks**
 
