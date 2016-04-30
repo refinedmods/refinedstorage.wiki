@@ -6,4 +6,4 @@ It draws a certain amount of RF/t, depending on which machines are connected to 
 
 In the Controller's GUI, a list of connected machines is visible. Hover over a machine to get the coordinates of it.
 
-When the Controller is broken, it will contain its energy.
+When the Controller is broken, it will maintain its energy.
