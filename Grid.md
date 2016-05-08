@@ -6,6 +6,10 @@ The items in the Grid can be sorted based on item name or item quantity. The dir
 
 Items can be shift clicked from and to the Grid.
 
-When JEI is installed the player can choose between 2 search bar modes for the Grid:
-- Normal: This just gives the search bar normal behaviour
-- JEI synchronized: This will synchronize your search query in the Grid with the JEI item view
+## Search Box Modes
+|Type|Description|
+|----|-------|
+|Normal|The default search box mode|
+|Normal (autoselected)|Autoselects the search box|
+|JEI synchronized|Synchronizes the search box with JEI|
+|JEI synchronized (autoselected)|Synchronizes the search box with JEI and autoselects the search box|
