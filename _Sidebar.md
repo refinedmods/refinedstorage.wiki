@@ -7,7 +7,7 @@
 **Blocks**
 
 - [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
-- [Creative Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Controller)
+  - [Creative Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Controller)
 - [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable)
 - [Constructor](https://github.com/raoulvdberge/refinedstorage/wiki/Constructor)
 - [Destructor](https://github.com/raoulvdberge/refinedstorage/wiki/Destructor)
@@ -18,12 +18,16 @@
 - [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer)
 - [External Storage](https://github.com/raoulvdberge/refinedstorage/wiki/External-Storage)
 - [Interface](https://github.com/raoulvdberge/refinedstorage/wiki/Interface)
+- [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter)
+- [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor)
 - [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid)
-- [Crafting Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Grid)
-- [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid)
+  - [Crafting Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Grid)
+  - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid)
+- [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder)
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
 - [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer)
 - [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
+- [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless Transmitter)
 
 **Items**
 
@@ -36,4 +40,8 @@
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
-- [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
+  - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
+- [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade)
+  - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
+  - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
+  - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
