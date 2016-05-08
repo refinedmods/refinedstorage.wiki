@@ -18,7 +18,7 @@
 - [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer)
 - [External Storage](https://github.com/raoulvdberge/refinedstorage/wiki/External-Storage)
 - [Interface](https://github.com/raoulvdberge/refinedstorage/wiki/Interface)
-- [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter)
+- [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) ![New](http://i.imgur.com/EvIx9kf.png)
 - [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor) ![New](http://i.imgur.com/EvIx9kf.png)
 - [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid)
   - [Crafting Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Grid)
