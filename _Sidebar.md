@@ -1,5 +1,4 @@
 ## Refined Storage Wiki
-
 - [Home](https://github.com/raoulvdberge/refinedstorage/wiki)
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
   - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting) ![New](http://i.imgur.com/EvIx9kf.png)
