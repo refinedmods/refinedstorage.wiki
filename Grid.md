@@ -13,3 +13,14 @@ Items can be shift clicked from and to the Grid.
 |Normal (autoselected)|Autoselects the search box|
 |JEI synchronized|Synchronizes the search box with JEI|
 |JEI synchronized (autoselected)|Synchronizes the search box with JEI and autoselects the search box|
+
+## Inputs
+|Type|Description|
+|----|-------|
+|Left click|Takes at most 64 items|
+|Right click|Takes at most 32 items|
+|Middle click|Takes 1 item|
+|SHIFT|Pushes the items in the player's inventory|
+|SHIFT + CTRL|Forces the crafting GUI even if the item is available|
+
+These can be combined, for example: *SHIFT* + *middle click* will push 1 item in the player's inventory.
