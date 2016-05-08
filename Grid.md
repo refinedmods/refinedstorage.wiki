@@ -22,5 +22,3 @@ Items can be shift clicked from and to the Grid.
 |Middle click|Takes 1 item|
 |SHIFT|Pushes the items in the player's inventory|
 |SHIFT + CTRL|Forces the crafting GUI even if the item is available|
-
-These can be combined, for example: *SHIFT* + *middle click* will push 1 item in the player's inventory.
