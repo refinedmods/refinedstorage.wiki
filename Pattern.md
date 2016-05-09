@@ -4,8 +4,10 @@ A Pattern is an item that is used in autocrafting.
 
 ## Crafting Pattern
 
-A crafting pattern is a pattern made in a Pattern Grid. A crafting pattern is used for regular crafting recipes.
+A crafting pattern is used for basic crafting tasks and is made in a [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid).
 
 ## Processing Pattern
 
-A processing pattern is used for autocrafting with machines. It takes inputs and outputs, so the storage system knows what to expect. It is made in a Processing Pattern Encoder.
+A processing pattern is used for autocrafting with machines. It takes up to 9 inputs and 9 outputs, so the storage system knows what to take and what to expect.
+
+It is made in a [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder).
