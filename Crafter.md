@@ -4,5 +4,5 @@ A crafter is a block that crafts items with [Patterns](https://github.com/raoulv
 
 With [Processing Patterns](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern#processing-pattern), the Crafter has to face the correct input side of the machine.
 
-## Applicable Upgrades
+## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
