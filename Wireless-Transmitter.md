@@ -6,5 +6,5 @@ The default range is 16 blocks, but can be upgraded with [Range Upgrades](https:
 
 The network may contain multiple Wireless Transmitters, the range will stack.
 
-## Applicable Upgrades
+## Applicable upgrades
 - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
