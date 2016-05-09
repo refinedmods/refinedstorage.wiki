@@ -4,5 +4,5 @@ The Destructor destroys blocks in front of it and puts the drops in the system. 
 
 The Destructor has the ability to only break certain blocks, with the whitelist and blacklist option. Said whitelist and blacklist can be NBT and/ or damage sensitive.
 
-## Applicable Upgrades
+## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
