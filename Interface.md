@@ -8,6 +8,6 @@ There is also an option for exporting items from the system. The exported items 
 
 To clear an exported item configuration use shift and click on the item to clear. Use the left and right mouse buttons to decrement or increment the amount that has to be exported.
 
-## Applicable Upgrades
+## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
 - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
