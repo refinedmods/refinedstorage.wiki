@@ -6,6 +6,6 @@ Before being able to export anything, the player has to choose items to export.
 
 The Exporter should face the block it's exporting to in a way that the wanted slot is possible to reach from that side.
 
-## Applicable Upgrades
+## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
 - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
