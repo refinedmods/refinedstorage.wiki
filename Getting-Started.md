@@ -17,6 +17,8 @@ Craft following blocks (in order) to have a minimal setup:
 
 You can connect these machines with [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable), but you can also just place them next to each other in any direction.
 
+After connecting these machines, put the [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) in the [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive).
+
 ## How to learn this mod
 
 Read up about the blocks needed for the minimal setup.
