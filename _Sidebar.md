@@ -38,7 +38,7 @@
 - [Quartz Enriched Iron](https://github.com/raoulvdberge/refinedstorage/wiki/Quartz-Enriched-Iron)
 - [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part)
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
-- [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing)
+- [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing) ![New](http://i.imgur.com/EvIx9kf.png)
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) ![New](http://i.imgur.com/EvIx9kf.png)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
   - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
