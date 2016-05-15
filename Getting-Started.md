@@ -8,6 +8,8 @@ A decent amount of diamonds and gold is also required for some items.
 
 ## A minimal setup
 
+Make sure you have JEI (Just Enough Items) installed so you can see the [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer) recipes.
+
 Craft following blocks (in order) to have a minimal setup:
 - [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) (1x)
 - [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer) (1x)
