@@ -16,6 +16,6 @@ It has to be put in a [Disk Drive](https://github.com/raoulvdberge/refinedstorag
 
 ## Uncrafting a Storage Disk
 
-When the Storage Disk is empty, the player can retrieve the [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part) of the Storage Disk by selecting it and right clicking.
+When the Storage Disk is empty, the player can retrieve the [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part) of the Storage Disk by selecting it and right clicking while sneaking.
 
 The player will also receive a [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing).
