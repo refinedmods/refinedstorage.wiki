@@ -13,10 +13,13 @@ In the [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) yo
 
 Applying a recipe to a pattern is done with the [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid).
 
-The [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) is the actual block that will craft the item.
+The [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) is the actual block that will craft the item. In this block, you have to insert the [Patterns](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) you created in the [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid).
 
 The player can then request the item through any kind of [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid).
 
-Once the crafting has started, the Crafter will take all the items required. When a required item is not found in the system, it will try to schedule a subtask to craft that item.
+Once the crafting has started, the [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) will take all the items required. When a required item is not found in the system, it will try to schedule a subtask to craft that item.
 
 However, if the missing item doesn't have a [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) in the system, the player will have to create that [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) and insert it into a [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) or insert the missing item manually in the system.
+
+## Processing crafting tasks
+Read up more about this [here](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern#processing-pattern).
