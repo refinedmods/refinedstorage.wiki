@@ -4,7 +4,7 @@ Autocrafting works a bit different than it does in Applied Energistics.
 
 ## A minimal setup
 Craft following blocks and items (in order) to have a basic autocrafting setup:
-- [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) (a few, depends on how many items you want to autocraft)
+- [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) (a few, depends on how many items you want autocrafting for)
 - [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) (1x)
 - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid) (1x)
 - [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor) (1x, optional but highly recommended to see what items are missing and what you are crafting)
