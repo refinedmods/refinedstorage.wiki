@@ -2,7 +2,7 @@
 
 The Solderer is a block that is used for crafting several items from the mod.
 
-Use of JustEnoughItems (JEI) is (highly) recommended to see the recipes for the Solderer.
+Use of Just Enough Items (JEI) is (highly) recommended to see the recipes for the Solderer.
 
 ## Automation
 One can automate the Solderer by using the correct side to input into a slot.
