@@ -1,7 +1,7 @@
 ## Refined Storage Wiki
 - [Home](https://github.com/raoulvdberge/refinedstorage/wiki)
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
-  - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting) ![New](http://i.imgur.com/EvIx9kf.png)
+  - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting)
 - [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.9/CHANGELOG.md)
 
 **Blocks**
@@ -18,16 +18,16 @@
 - [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer)
 - [External Storage](https://github.com/raoulvdberge/refinedstorage/wiki/External-Storage)
 - [Interface](https://github.com/raoulvdberge/refinedstorage/wiki/Interface)
-- [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) ![New](http://i.imgur.com/EvIx9kf.png)
-- [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor) ![New](http://i.imgur.com/EvIx9kf.png)
+- [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter)
+- [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor)
 - [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid)
   - [Crafting Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Grid)
-  - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid) ![New](http://i.imgur.com/EvIx9kf.png)
-- [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder) ![New](http://i.imgur.com/EvIx9kf.png)
+  - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid)
+- [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder)
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
 - [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer)
 - [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
-- [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter) ![New](http://i.imgur.com/EvIx9kf.png)
+- [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter)
 
 **Items**
 
@@ -38,11 +38,11 @@
 - [Quartz Enriched Iron](https://github.com/raoulvdberge/refinedstorage/wiki/Quartz-Enriched-Iron)
 - [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part)
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
-- [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing) ![New](http://i.imgur.com/EvIx9kf.png)
-- [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) ![New](http://i.imgur.com/EvIx9kf.png)
+- [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing)
+- [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
   - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
-- [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade) ![New](http://i.imgur.com/EvIx9kf.png)
-  - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade) ![New](http://i.imgur.com/EvIx9kf.png)
-  - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade) ![New](http://i.imgur.com/EvIx9kf.png)
-  - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade) ![New](http://i.imgur.com/EvIx9kf.png)
+- [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade)
+  - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
+  - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
+  - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
