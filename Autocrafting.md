@@ -1,7 +1,5 @@
 # Autocrafting
 
-Autocrafting works a bit different than it does in Applied Energistics.
-
 ## A minimal setup
 Craft following blocks and items (in order) to have a basic autocrafting setup:
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) (a few, depends on how many items you want autocrafting for)
