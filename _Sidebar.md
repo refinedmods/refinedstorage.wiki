@@ -2,7 +2,7 @@
 - [Home](https://github.com/raoulvdberge/refinedstorage/wiki)
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
   - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting)
-- [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.9/CHANGELOG.md)
+- [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.9.4/CHANGELOG.md)
 
 **Blocks**
 
