@@ -2,7 +2,7 @@
 
 Welcome to the Refined Storage wiki!
 
-This wiki applies to Refined Storage version 0.6.10.
+This wiki applies to Refined Storage version 0.6.11 and 0.7.
 
 ## About
 
