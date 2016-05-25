@@ -10,7 +10,9 @@ This wiki applies to Refined Storage versions 0.6.12 and 0.7.3.
 
 Refined Storage gives players access to all their items at once. These items are stored safely in one of the many storage capabilities the mod offers.
 
-The mod is not only used to get access to items in one handy interface, but also to manipulate items and blocks in the world and from the system.
+The mod is not only used to get access to items in one handy interface, but also to manipulate items and blocks in the world and from the system with importers, exporters, constructors, destructors and more!
+
+The mod also allows the player to set up autocrafting.
 
 ## Getting Started
 
