@@ -7,11 +7,9 @@ Use of JEI (Just Enough Items) is (highly) recommended to see the recipes for th
 ## Automation
 |Side|Slot|
 |----|----|
-|North|Top slot|
-|East|Top slot|
-|South|Down slot|
-|West|Down slot|
-|Up|Middle slot|
+|Left side from facing|Top slot|
+|Right side from facing|Bottom slot|
+|Top|Middle slot|
 |Down|Output slot|
 
 ## Applicable upgrades
