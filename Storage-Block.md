@@ -17,3 +17,7 @@ When breaking the Storage Block, the items that it holds persist, so you won't l
 |16k Storage Block|16000 items|
 |64k Storage Block|64000 items|
 |Creative Storage Block|Infinite items|
+
+## Uncrafting a Storage Disk
+
+When the Storage Block is empty, the player can retrieve the [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part), the [Basic Processor](https://github.com/raoulvdberge/refinedstorage/wiki/Processor) and the [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing) back by selecting it and right clicking while sneaking.
