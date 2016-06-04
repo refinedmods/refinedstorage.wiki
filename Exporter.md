@@ -8,4 +8,5 @@ The Exporter should face the block it's exporting to in a way that the wanted sl
 
 ## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
+- [Stack Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Stack-Upgrade)
 - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
