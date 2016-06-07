@@ -6,4 +6,14 @@ A (negative or positive) priority can be chosen (where a higher priority gets hi
 
 There is also a whitelist and blocklist option to only allow or forbid some items from entering the inventory.
 
-This block has support for blocks that utilize the *Deep Storage Unit* API so barrels for example will also work.
+## Integration
+
+The External Storage works with all inventories. There is special integration for Storage Drawers.
+
+## Energy usage
+
+|Type|RF|
+|----|------|
+|Normal inventory|2 RF/t|
+|Drawer (Storage Drawers)|2 RF/t|
+|Drawer Controller (Storage Drawer)|2 RF/t per connected drawer|
