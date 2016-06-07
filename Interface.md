@@ -10,3 +10,4 @@ To clear an exported item configuration use shift and click on the item to clear
 
 ## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
+- [Stack Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Stack-Upgrade)
