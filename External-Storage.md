@@ -14,6 +14,7 @@ The External Storage works with all inventories. There is special integration fo
 
 |Type|RF|
 |----|------|
+|No inventory connected|0 RF/t|
 |Normal inventory|2 RF/t|
 |Drawer (Storage Drawers)|2 RF/t|
 |Drawer Controller (Storage Drawer)|2 RF/t per connected drawer|
