@@ -14,7 +14,16 @@ Items can be shift clicked from and to the Grid.
 |JEI synchronized|Synchronizes the search box with JEI|
 |JEI synchronized (autoselected)|Synchronizes the search box with JEI and autoselects the search box|
 
-When using right click on the search bar, it'll clear the search query.
+## Search Box Filters
+Prefix your search query with `@` followed by the mod ID to only show items of said mod in your Grid.
+
+You can also give search terms after that, so it'll only display certain items of that mod.
+
+For example:
+- `@ic2` will only show IndustrialCraft 2 items and blocks
+- `@ic2 nuclear` will only show IndustrialCraft 2 items and blocks that have "nuclear" in its name
+
+You can also search based on tooltip, with `#`.
 
 ## Inputs
 |Type|Description|
@@ -24,3 +33,4 @@ When using right click on the search bar, it'll clear the search query.
 |Middle click|Takes 1 item|
 |SHIFT|Pushes the items to the player's inventory|
 |SHIFT + CTRL|Forces the crafting GUI even if the item is available|
+|Right click on search bar|Clears the search query|
