@@ -8,4 +8,4 @@ Items from the crafting slots can be shift clicked into the system.
 
 When using shift it will try to keep getting items from the system and crafting until 64 items are crafted.
 
-The Crafting Grid integrates with JEI (Just Enough Items) so the player can use recipes from JEI.
+The Crafting Grid integrates with JEI (Just Enough Items) so the player can use recipe transferring.
