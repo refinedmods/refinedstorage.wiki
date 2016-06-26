@@ -1,8 +1,8 @@
 # Wireless Grid
 
-With the Wireless Grid the player can acess their items from anywhere.
+With the Wireless Grid the player can access their items from anywhere.
 
-To activate the Wireless Grid, the player has to right click the item on a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
+To activate the Wireless Grid, the player has to right click the Wireless Grid on a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
 
 To use the Wireless Grid the item needs RF power. Obviously, you'd have to charge it in a block that charges items (use another mod for this).
 
