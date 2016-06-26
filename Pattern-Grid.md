@@ -4,4 +4,4 @@ The Pattern Grid is the same as a regular [Grid](https://github.com/raoulvdberge
 
 It is only possible to create normal crafting patterns with this block, not [Processing Patterns](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern#processing-pattern), use the [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder) for that.
 
-The Pattern Grid integrates with JEI (Just Enough Items) so the player can use recipes from JEI.
+The Pattern Grid integrates with JEI (Just Enough Items) so the player can use recipe transferring.
