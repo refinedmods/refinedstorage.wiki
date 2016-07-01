@@ -7,7 +7,7 @@ Craft following blocks and items (in order) to have a basic autocrafting setup:
 - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid) (1x)
 - [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor) (1x, optional but highly recommended to see what items are missing and what you are crafting)
 
-In the [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) you'll be storing the recipe, so the storage system knows how to craft the item.
+In the [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) you'll be storing the recipe of each craftable item, so the storage system knows how to craft the item.
 
 Applying a recipe to a pattern is done with the [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid).
 
