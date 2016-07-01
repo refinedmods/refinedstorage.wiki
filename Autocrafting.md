@@ -19,5 +19,7 @@ Once the crafting has started, the [Crafter](https://github.com/raoulvdberge/ref
 
 However, if the missing item doesn't have a [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) in the system, the player will have to create that [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern) and insert it into a [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) or insert the missing item manually in the system.
 
+It is possible to make the crafting process faster with [Speed Upgrades](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade).
+
 ## Processing crafting tasks
 Read up more about this [here](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern#processing-pattern).
