@@ -11,6 +11,6 @@ When you supply a machine or item that needs energy with one of the supported en
 ## Supported energy systems
 |Type |From|To  |
 |-----|----|----|
-|RF   |1 RF|1 RS|
+|Redstone Flux|1 RF|1 RS|
 |Tesla|1 T |1 RS|
-|EU   |1 EU|4 RS|
+|IndustrialCraft2 EU|1 EU|4 RS|
