@@ -14,7 +14,7 @@ A decent amount of diamonds and gold is also required for some items.
 Craft following blocks (in order) to have a minimal setup:
 - [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) (1x)
 
-You are supposed to connect the following machines with [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable), but you can also just place them next to each other in any direction:
+You are supposed to connect the following machines to the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) with [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable), but you can also just place them next to each other in any direction:
 
 - [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer) (1x)
 - [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive) (1x)
