@@ -21,9 +21,7 @@ You are supposed to connect the following machines to the [Controller](https://g
 - [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) (1x)
 - [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid) (1x)
 
-These machines need energy to run. You don't give energy to each machine individually, that would be tedious.
-
-You just provide [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy) to the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
+These machines need energy to run. You don't give energy to each machine individually, that would be tedious. You just provide [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy) to the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
 
 After connecting these machines, put the [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) in the [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive).
 
