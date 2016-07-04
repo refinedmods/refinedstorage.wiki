@@ -4,7 +4,7 @@ With the Wireless Grid the player can access their items from anywhere.
 
 To activate the Wireless Grid, the player has to right click the Wireless Grid on a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
 
-To use the Wireless Grid the item needs RS power. Obviously, you'd have to charge it in a block that charges items with [one of the supported energy systems](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy).
+To use the Wireless Grid the item needs RS power. You'll have to charge it in a block that charges items with [one of the supported energy systems](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy).
 
 After doing all these steps, the Wireless Grid is still missing a signal from the system. Add at least 1 [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter) to the network to get a basic range of 16 blocks.
 
