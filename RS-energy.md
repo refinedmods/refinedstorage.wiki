@@ -6,7 +6,7 @@ There is no way to generate RS.
 
 RS is just a middleman for all the different power systems.
 
-When you supply a machine or item that needs energy with one of the supported energy systems, Refined Storage will automatically convert it to RS units.
+When you supply the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) with one of the supported energy systems, Refined Storage will automatically convert it to RS units.
 
 ## Supported energy systems
 |Type |From|To  |
