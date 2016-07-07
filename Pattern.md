@@ -1,6 +1,6 @@
 # Pattern
 
-A Pattern is an item that is used in autocrafting.
+A Pattern is an item that is used in [autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting).
 
 ## Clearing a Pattern
 
