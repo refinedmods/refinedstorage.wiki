@@ -26,6 +26,6 @@ Sometimes you want to set up autocrafting for recipes that don't have any regula
 
 For something like that you'll have to create a [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder). In that block, you assign a series of input items and a series of output items to a [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern).
 
-So for the iron ingot example, you stick an iron ore in the input section, and an iron ingot in the output section. Then make the processing pattern.
+So for the iron ingot example, you stick an iron ore in the input section, and an iron ingot in the output section. Then make the [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern).
 
 Next up, you'll have to make a [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) and let it face the furnace (or whatever machine you're setting up processing for) in a way it can input it in the correct slot. Then stick a [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer) on the bottom face of the furnace to suck up the final iron ingot and finish the crafting task.
