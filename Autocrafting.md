@@ -24,7 +24,7 @@ It is possible to make the crafting process faster with [Speed Upgrades](https:/
 ## Processing crafting tasks
 Sometimes you want to set up autocrafting for recipes that don't have any regular crafting recipe. For example: autocrafting an iron ingot by putting iron ore in a furnace.
 
-For something like that you'll have to create a [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder). In that block, you assign maximum 9 inputs to maximum 9 outputs.
+For something like that you'll have to create a [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder). In that block, you assign a series of input items and a series of output items to a [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern).
 
 So for the iron ingot example, you stick an iron ore in the input section, and an iron ingot in the output section. Then make the processing pattern.
 
