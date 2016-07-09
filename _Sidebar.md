@@ -9,6 +9,7 @@
 
 - [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
   - [Creative Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Controller)
+- [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer)
 - [Cable](https://github.com/raoulvdberge/refinedstorage/wiki/Cable)
 - [Quartz Enriched Iron Block](https://github.com/raoulvdberge/refinedstorage/wiki/Quartz-Enriched-Iron-Block)
 - [Constructor](https://github.com/raoulvdberge/refinedstorage/wiki/Constructor)
@@ -27,7 +28,6 @@
   - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid)
 - [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder)
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
-- [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer)
 - [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
 - [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter)
 
