@@ -8,7 +8,11 @@ There is also a whitelist and blocklist option to only allow or forbid some item
 
 ## Integration
 
-The External Storage works with all inventories. There is special integration for Storage Drawers.
+The External Storage works with all inventories.
+
+There is special integration for Storage Drawers.
+
+Inventories that use the MFR Deep Storage Unit API, like QuantumStorage, are supported as well.
 
 ## Energy usage
 
@@ -18,3 +22,4 @@ The External Storage works with all inventories. There is special integration fo
 |Normal inventory|1 RS/t|
 |Drawer (Storage Drawers)|1 RS/t|
 |Drawer Controller (Storage Drawer)|1 RS/t per connected drawer|
+|Deep Storage Unit (QuantumStorage)|1 RS/t|
