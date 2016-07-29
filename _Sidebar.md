@@ -42,6 +42,7 @@
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
 - [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing)
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern)
+- [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
   - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
 - [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade)
