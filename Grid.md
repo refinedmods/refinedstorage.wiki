@@ -25,6 +25,9 @@ For example:
 
 You can also search based on tooltip, with `#`.
 
+## Grid Filter
+A player can also insert a [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter) to filter certain items in any type of Grid.
+
 ## Inputs
 |Type|Description|
 |----|-------|
