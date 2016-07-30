@@ -4,7 +4,7 @@ In the Grid the player can see all the items stored in the system.
 
 The items in the Grid can be sorted based on item name or item quantity. The direction can also be chosen: ascending or descending.
 
-Items can be shift clicked from and to the Grid.
+It is also possible to only show craftable items, or only non-craftable items.
 
 ## Search Box Modes
 |Type|Description|
@@ -37,3 +37,5 @@ A player can also insert a [Grid Filter](https://github.com/raoulvdberge/refined
 |SHIFT|Pushes the items to the player's inventory|
 |SHIFT + CTRL|Forces the crafting GUI even if the item is available|
 |Right click on search bar|Clears the search query|
+
+These shortcuts can be combined. For example, pressing shift and middle click at the same time will push 1 item to the player inventory.
