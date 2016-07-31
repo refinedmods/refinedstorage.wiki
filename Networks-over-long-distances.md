@@ -1,7 +1,5 @@
 # Networks over long distances
 
-Before you read about this subject, read the introductions:
-
 ## The situation
 Sometimes, you may have different areas all scattered throughout your world.
 
