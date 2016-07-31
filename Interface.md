@@ -8,6 +8,12 @@ There is also an option for exporting items from the system.
 
 To clear an exported item configuration use shift and click on the item to clear. Use the left and right mouse buttons to increment or decrement the amount that has to be exported.
 
+## Automation
+|Type|Side|
+|----|----|
+|Insertion|Any side, besides bottom side|
+|Extraction|Only bottom side|
+
 ## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
 - [Stack Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Stack-Upgrade)
