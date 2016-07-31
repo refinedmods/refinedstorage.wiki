@@ -29,4 +29,4 @@ I suppose you could treat the [Network Receiver](https://github.com/raoulvdberge
 
 ## Important things to note
 - The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) in your main base and the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) in the other area has to be chunkloaded!
-- This only works when the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) and the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) are in the same dimension **NOTE: This limitation is removed in the update come, so the Transmitter will work cross-dimensionally soon ;)**
+- This only works when the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) and the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) are in the same dimension **NOTE: This limitation is removed in the update to come, so the Network Transmitter will work cross-dimensionally soon ;)**
