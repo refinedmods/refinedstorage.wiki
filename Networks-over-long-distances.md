@@ -17,7 +17,7 @@ This block will take a LOT of energy (of course, this depends on the config file
 
 Next up, craft a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card). I'll be telling for what you need this in a second, bear with me.
 
-After crafting a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card), craft a [Network Receivers](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) and place it in the area far away from your base.
+After crafting a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card), craft a [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) and place it in the area far away from your base.
 
 Take the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) and right click it on the [Network Receivers](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver).
 
