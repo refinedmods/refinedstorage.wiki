@@ -3,7 +3,7 @@
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
   - [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy)
   - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting)
-  - [Networks over long distances](https://github.com/raoulvdberge/refinedstorage/wiki/Networks-over-long-distances)
+  - [Networks over long distances](https://github.com/raoulvdberge/refinedstorage/wiki/Networks-over-long-distances) *(coming next version)*
 - [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.10/CHANGELOG.md)
 
 **Blocks**
@@ -31,8 +31,8 @@
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
 - [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
 - [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter)
-- [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter)
-- [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver)
+- [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) *(coming next version)*
+- [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) *(coming next version)*
 
 **Items**
 
@@ -45,10 +45,10 @@
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
 - [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing)
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern)
-- [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter)
+- [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter) *(coming next version)*
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
   - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
-- [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card)
+- [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) *(coming next version)*
 - [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade)
   - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
   - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
