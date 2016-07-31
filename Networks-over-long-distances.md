@@ -15,7 +15,7 @@ Simply craft a [Network Transmitter](https://github.com/raoulvdberge/refinedstor
 
 This block will take a LOT of energy (of course, this depends on the config file and the distance between your base and the area, but generally speaking...), so make sure your power situation is OK.
 
-Next up, craft a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card). I'll be telling for what you need this in a second, bear with me.
+Next up, craft a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card). I'll be telling what you need this for in a second, bear with me.
 
 After crafting a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card), craft a [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) and place it in the area far away from your base.
 
