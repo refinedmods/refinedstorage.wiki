@@ -23,7 +23,7 @@ Take the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Netw
 
 Put the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) in the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) so the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) knows where to send a signal to.
 
-And now you are done. Simply connect machines to your [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) according to the normal machine connecting rules. I suppose you could treat the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) as a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
+And now you are done. Simply connect machines to your [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) according to the normal machine connecting rules. I suppose you could treat the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) as a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) (just don't connect another [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) to the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver), or you are going to have a bad time, trust me).
 
 ## Important things to note
 - The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) in your main base has to be chunkloaded!
