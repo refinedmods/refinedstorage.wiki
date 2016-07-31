@@ -19,7 +19,7 @@ Next up, craft a [Network Card](https://github.com/raoulvdberge/refinedstorage/w
 
 After crafting a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card), craft a [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) and place it in the area far away from your base.
 
-Take the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) and right click it on the [Network Receivers](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver).
+Take the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) and right click it on the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver).
 
 Put the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) in the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) so the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) knows where to send a signal to.
 
