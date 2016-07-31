@@ -7,3 +7,5 @@ It does not do much by itself, but it does have storage for [RS energy](https://
 When the Controller is broken, it will maintain its energy.
 
 It draws a fixed amount of RS/t, depending on which machines are connected to it.
+
+Each Refined Storage system can only have 1 Controller, if you attempt to connect another Controller to the same network, you'll get an explosion.
