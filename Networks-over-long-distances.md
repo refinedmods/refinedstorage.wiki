@@ -6,23 +6,25 @@ Sometimes, you may have different areas all scattered throughout your world.
 ## The problem
 Here is the problem: you want access to your Refined Storage system on all of those areas.
 
-You could lay cables from your base to every area, but what if said area is 1000 blocks away? Are you really going to craft 1000 cables? Didn't think so.
+You could lay [Cables](https://github.com/raoulvdberge/refinedstorage/wiki/Cable) from your base to every area, but what if said area is 1000 blocks away? Are you really going to craft 1000 [Cables](https://github.com/raoulvdberge/refinedstorage/wiki/Cable)? Didn't think so.
 
 ## The solution
-Using Network Transmitters and Network Receivers!
+Using [Network Transmitters](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) and [Network Receivers](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver)!
 
-Simply craft a Network Transmitter and connect it to your Refined Storage system in your main base. This block will take a LOT of energy (of course, this depends on the config file but generally speaking...), so make sure your power situation is OK.
+Simply craft a [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) and connect it to your Refined Storage system in your main base.
 
-Next up, craft a Network Card. I'll be telling for what you need this in a second, bear with me.
+This block will take a LOT of energy (of course, this depends on the config file and the distance between your base and the area, but generally speaking...), so make sure your power situation is OK.
 
-After crafting a Network Card, craft a Network Receiver and place it in the area far away from your base.
+Next up, craft a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card). I'll be telling for what you need this in a second, bear with me.
 
-Take the Network Card and right click it on the Network Receiver.
+After crafting a [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card), craft a [Network Receivers](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) and place it in the area far away from your base.
 
-Put the Network Card in the Network Transmitter so the Network Transmitter knows where to send a signal to.
+Take the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) and right click it on the [Network Receivers](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver).
 
-And voila, you are done. Simply connect machines to your Network Receiver according to the normal machine connecting rules. I suppose you could treat the Network Receiver as a Controller.
+Put the [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card) in the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) so the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) knows where to send a signal to.
+
+And voila, you are done. Simply connect machines to your [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) according to the normal machine connecting rules. I suppose you could treat the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) as a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
 
 ## Important things to note
-- The Controller in your main base has to be chunkloaded!
-- This only works in the same dimension
+- The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) in your main base has to be chunkloaded!
+- This only works when the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) and the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) are in the same dimension
