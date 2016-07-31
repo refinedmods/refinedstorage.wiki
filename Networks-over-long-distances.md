@@ -28,5 +28,5 @@ And now you are done. Simply connect machines to your [Network Receiver](https:/
 I suppose you could treat the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) as a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) (just don't connect another [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) to the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver), or you are going to have a bad time ;)).
 
 ## Important things to note
-- The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) in your main base has to be chunkloaded!
+- The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) in your main base and the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) in the other area has to be chunkloaded!
 - This only works when the [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter) and the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) are in the same dimension
