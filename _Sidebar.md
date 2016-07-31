@@ -1,9 +1,10 @@
 ## Refined Storage Wiki
 - [Home](https://github.com/raoulvdberge/refinedstorage/wiki)
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
+  - [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy)
   - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting)
+  - [Networks over long distances](https://github.com/raoulvdberge/refinedstorage/wiki/Networks-over-long-distances)
 - [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.10/CHANGELOG.md)
-- [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy)
 
 **Blocks**
 
