@@ -30,6 +30,8 @@
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
 - [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
 - [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter)
+- [Network Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Transmitter)
+- [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver)
 
 **Items**
 
@@ -45,6 +47,7 @@
 - [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
   - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
+- [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card)
 - [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade)
   - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
   - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
