@@ -54,3 +54,4 @@
   - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
   - [Stack Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Stack-Upgrade)
   - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
+  - [Interdimensional Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Interdimensional-Upgrade)
