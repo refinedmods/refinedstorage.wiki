@@ -28,8 +28,6 @@ And now you are done. Simply connect machines to your [Network Receiver](https:/
 I suppose you could treat the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) as a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) (just don't connect another [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) to the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver), or you are going to have a bad time ;)).
 
 ## What if my other area is in another dimension?
-**IN 0.8.13 THIS DOESN'T WORK YET, BUT IT WILL WORK FOR THE NEXT VERSION WHICH COMES OUT IN A FEW HRS.**
-
 You do the exact same process. There is one big difference: the power cost and a neccesary upgrade.
 
 When the [Network Receiver](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Receiver) is in another dimension it no longer calculates the power cost based on distance, but it'll have a fixed power cost of 1000 RS/t.
