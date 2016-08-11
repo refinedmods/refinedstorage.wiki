@@ -10,10 +10,10 @@ After doing all these steps, the Wireless Grid is still missing a signal from th
 
 If the Wireless Grid is ready for use, it will light up blue.
 
-Sometimes, the Wireless Grid stays gray. To enable it make sure that:
+Sometimes, the Wireless Grid doesn't open or stays gray. To enable it make sure that:
 - The Wireless Grid is bound to a [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
-- That you are in range of the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
 - There is at least 1 [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter) connected to the network
+- That you are in range of the [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter)
 - The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) block is still in the world on the place where you bound it to
 - You are in the same dimension as your [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
 
