@@ -23,8 +23,6 @@ For example:
 - `@ic2` will only show IndustrialCraft 2 items and blocks
 - `@ic2 nuclear` will only show IndustrialCraft 2 items and blocks that have "nuclear" in its name
 
-You can also search based on tooltip, with `#`.
-
 ## Grid Filter
 A player can also insert a [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter) to filter certain items in any type of Grid.
 
