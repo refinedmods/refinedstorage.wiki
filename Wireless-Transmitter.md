@@ -8,5 +8,7 @@ Placing 2 Wireless Transmitters next to each other for example will not do that 
 
 Instead, you have to spread out your Wireless Transmitters around the world.
 
+**Keep in mind that you have to place the Wireless Transmitter on a cable!**
+
 ## Applicable upgrades
 - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
