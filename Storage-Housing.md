@@ -1,7 +1,5 @@
 # Storage Housing
 
-A Storage Housing is a [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) without any [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part) assigned to it.
+A Storage Housing is a [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) or [Fluid Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Disk) without any [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part) or [Fluid Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Part) assigned to it.
 
-Click [here](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk#uncrafting-a-storage-disk) to learn more about obtaining this item.
-
-The player can craft another [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) with this item by combining the Storage Housing with a [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part).
+The player can craft another [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) or [Fluid Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Disk) with this item by combining the Storage Housing with a [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part) or [Fluid Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Part) respectively.
