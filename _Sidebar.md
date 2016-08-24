@@ -18,6 +18,7 @@
 - [Detector](https://github.com/raoulvdberge/refinedstorage/wiki/Detector)
 - [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive)
 - [Storage Block](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Block)
+- [Fluid Storage Block](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Block)
 - [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer)
 - [Exporter](https://github.com/raoulvdberge/refinedstorage/wiki/Exporter)
 - [External Storage](https://github.com/raoulvdberge/refinedstorage/wiki/External-Storage)
