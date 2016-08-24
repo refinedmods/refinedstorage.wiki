@@ -20,4 +20,4 @@ When breaking the Fluid Storage Block, the fluids that it holds persist, so you 
 
 ## Uncrafting a Fluid Storage Block
 
-When the Fluid Storage Block is empty, the player can retrieve the [Fluid-Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Part), the [Basic Processor](https://github.com/raoulvdberge/refinedstorage/wiki/Processor) and the [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing) back by selecting it and right clicking while sneaking.
+When the Fluid Storage Block is empty, the player can retrieve the [Fluid Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Part), the [Basic Processor](https://github.com/raoulvdberge/refinedstorage/wiki/Processor) and the [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing) back by selecting it and right clicking while sneaking.
