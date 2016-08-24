@@ -27,6 +27,7 @@
 - [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid)
   - [Crafting Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Grid)
   - [Pattern Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern-Grid)
+  - [Fluid Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Grid)
 - [Processing Pattern Encoder](https://github.com/raoulvdberge/refinedstorage/wiki/Processing-Pattern-Encoder)
 - [Relay](https://github.com/raoulvdberge/refinedstorage/wiki/Relay)
 - [Machine Casing](https://github.com/raoulvdberge/refinedstorage/wiki/Machine-Casing)
