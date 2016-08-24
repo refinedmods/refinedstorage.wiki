@@ -46,6 +46,7 @@
 - [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part)
 - [Fluid Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Part)
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
+- [Fluid Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Disk)
 - [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing)
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern)
 - [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter)
