@@ -1,6 +1,6 @@
 # External Storage
 
-The External Storage is a block that provides the system with storage of the inventory in front of the block. **It's like the Storage Bus in Applied Energistics**.
+The External Storage is a block that provides the system with storage of the inventory or fluid tank in front of the block. **It's like the Storage Bus in Applied Energistics**.
 
 A (negative or positive) priority can be chosen (where a higher priority gets higher precedence to place items in).
 
