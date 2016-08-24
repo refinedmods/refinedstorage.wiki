@@ -44,6 +44,7 @@
 - [Destruction Core](https://github.com/raoulvdberge/refinedstorage/wiki/Destruction-Core)
 - [Quartz Enriched Iron](https://github.com/raoulvdberge/refinedstorage/wiki/Quartz-Enriched-Iron)
 - [Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Part)
+- [Fluid Storage Part](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Part)
 - [Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk)
 - [Storage Housing](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Housing)
 - [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern)
