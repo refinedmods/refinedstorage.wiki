@@ -22,6 +22,7 @@
 - [Exporter](https://github.com/raoulvdberge/refinedstorage/wiki/Exporter)
 - [External Storage](https://github.com/raoulvdberge/refinedstorage/wiki/External-Storage)
 - [Interface](https://github.com/raoulvdberge/refinedstorage/wiki/Interface)
+  - [Fluid Interface](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Interface)
 - [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter)
 - [Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Monitor)
 - [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid)
