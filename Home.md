@@ -2,8 +2,7 @@
 
 Welcome to the Refined Storage wiki!
 
-This wiki applies to Refined Storage version 0.9.x.
-
+This wiki applies to Refined Storage version 1.0.
 ## About
 
 #### Refined Storage is an Applied Energistics style mod for Minecraft 1.10.2.
