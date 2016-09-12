@@ -29,3 +29,5 @@ For something like that you'll have to create a [Processing Pattern Encoder](htt
 So for the iron ingot example, you stick an iron ore in the input section, and an iron ingot in the output section. Then make the [Pattern](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern).
 
 Next up, you'll have to make a [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) and let it face the furnace (or whatever machine you're setting up processing for) in a way it can input it in the correct slot. Then stick a [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer) on the bottom face of the furnace to suck up the final iron ingot and finish the crafting task.
+
+Refined Storage will take all the items that the pattern requires from the system, and then it'll insert them into the machine.
