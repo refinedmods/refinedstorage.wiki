@@ -6,7 +6,7 @@ With [Patterns](https://github.com/raoulvdberge/refinedstorage/wiki/Pattern#proc
 
 ## Triggering crafting tasks with a redstone signal
 
-It is also possible to trigger crafting tasks with a redstone signal by toggling the "Trigger autocrafting with redstone signal" to "On".
+It is also possible to trigger crafting tasks with a redstone signal by toggling "Trigger autocrafting with redstone signal" to "On".
 
 Then, the Crafter will schedule task(s) for all the patterns in it if a task for those patterns isn't running yet.
 
