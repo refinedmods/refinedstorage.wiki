@@ -33,4 +33,5 @@ Next up, you'll have to make a [Crafter](https://github.com/raoulvdberge/refined
 Refined Storage will take all the items that the pattern requires from the system, and then it'll insert them into the machine.
 
 ## Triggering crafting tasks with a redstone signal
-Read more about this subject [here](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter#triggering-crafting-tasks-with-a-redstone-signal).
+
+This is possible and is done through the [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter). Read more about this subject [here](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter#triggering-crafting-tasks-with-a-redstone-signal).
