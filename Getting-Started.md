@@ -21,7 +21,7 @@ This is the block where you'll be giving [RS energy](https://github.com/raoulvdb
 
 ### Step 2: The Solderer
 
-To make some of the items and blocks in the next step you'll need the [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer).
+To make some of the items and blocks in the next step you'll need to craft the [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer).
 
 The [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solderer) is the crafting mechanic Refined Storage uses for a bunch of items and blocks.
 
@@ -29,11 +29,11 @@ Connect the [Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Solde
 
 Make sure the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) has [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy)!
 
-### Step 3: All the rest
+### Step 3: Storage and accessing your items
 
-You'll need a [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive) and a [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) to store your items.
+Craft a [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive) and a [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) to store your items.
 
-Put the [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) in the [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive)
+Put the [1k Storage Disk](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) in the [Disk Drive](https://github.com/raoulvdberge/refinedstorage/wiki/Disk-Drive).
 
 Craft a [Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Grid) to access your items.
 
