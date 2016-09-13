@@ -31,3 +31,6 @@ So for the iron ingot example, you stick an iron ore in the input section, and a
 Next up, you'll have to make a [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter) and let it face the furnace (or whatever machine you're setting up processing for) in a way it can input it in the correct slot. Then stick a [Importer](https://github.com/raoulvdberge/refinedstorage/wiki/Importer) on the bottom face of the furnace to suck up the final iron ingot and finish the crafting task.
 
 Refined Storage will take all the items that the pattern requires from the system, and then it'll insert them into the machine.
+
+## Triggering crafting tasks with a redstone signal
+Read more about this subject [here](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter#triggering-crafting-tasks-with-a-redstone-signal).
