@@ -15,7 +15,7 @@ A decent amount of diamonds and gold is also required for some items.
 
 Craft the [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller).
 
-The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) is the "master" of the network.
+The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) is the "master" of the storage network.
 
 This is the block where you'll be giving [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy) to.
 
