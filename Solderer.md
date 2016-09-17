@@ -4,15 +4,7 @@ The Solderer is a block that is used for crafting several items from the mod.
 
 Use of JEI (Just Enough Items) is (highly) recommended to see the recipes for the Solderer.
 
-## Automation
-|Side|Slot|
-|----|----|
-|Left side from facing|Top slot|
-|Right side from facing|Bottom slot|
-|Top|Middle slot|
-|Down|Output slot|
-
-![Screenshot](https://raw.githubusercontent.com/raoulvdberge/refinedstorage/mc1.10/screenshots/solderer_automation.png)
+Items can be inserted at any side, but not the bottom side. The bottom side is meant for extracting the output.
 
 ## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
