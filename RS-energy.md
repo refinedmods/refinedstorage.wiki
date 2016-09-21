@@ -12,6 +12,6 @@ When you supply the [Controller](https://github.com/raoulvdberge/refinedstorage/
 |Type |From|To  |
 |-----|----|----|
 |Redstone Flux|1 RF|1 RS|
-|Forge Energy|1 FU|1 RS|
+|Forge Energy|1 Forge Energy|1 RS|
 |Tesla|1 T |1 RS|
 |IndustrialCraft2 EU|1 EU|4 RS|
