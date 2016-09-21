@@ -3,6 +3,7 @@
 - [Getting Started](https://github.com/raoulvdberge/refinedstorage/wiki/Getting-Started)
   - [RS energy](https://github.com/raoulvdberge/refinedstorage/wiki/RS-energy)
   - [Autocrafting](https://github.com/raoulvdberge/refinedstorage/wiki/Autocrafting)
+  - [Automating the Solderer](https://github.com/raoulvdberge/refinedstorage/wiki/Automating-the-Solderer)
   - [Networks over long distances](https://github.com/raoulvdberge/refinedstorage/wiki/Networks-over-long-distances)
 - [Changelog](https://github.com/raoulvdberge/refinedstorage/blob/mc1.10/CHANGELOG.md)
 
