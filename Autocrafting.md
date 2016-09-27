@@ -35,3 +35,9 @@ Refined Storage will take all the items that the pattern requires from the syste
 ## Triggering crafting tasks with a redstone signal
 
 This is possible and is done through the [Crafter](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter). Read more about this subject [here](https://github.com/raoulvdberge/refinedstorage/wiki/Crafter#triggering-crafting-tasks-with-a-redstone-signal).
+
+## Fluid autocrafting
+
+Make sure the fluid is in your fluid storage and you have a bucket in your system (you can also add a crafting pattern for it).
+
+When doing the autocraft, Refined Storage will take a bucket from your system, fill it, craft with it, and give you an empty bucket back.
