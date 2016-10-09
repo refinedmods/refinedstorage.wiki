@@ -5,7 +5,7 @@ Welcome to the Refined Storage wiki!
 This wiki applies to Refined Storage version 1.1.x.
 ## About
 
-#### Refined Storage is an Applied Energistics style mod for Minecraft 1.10.2.
+#### Refined Storage is an Applied Energistics 1 style mod for Minecraft 1.10.2.
 
 Refined Storage gives players access to all their items at once. These items are stored safely in one of the many storage capabilities that the mod offers.
 
