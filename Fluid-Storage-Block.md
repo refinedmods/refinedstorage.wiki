@@ -8,6 +8,8 @@ There is also a whitelist and blocklist option to only allow or forbid some flui
 
 When breaking the Fluid Storage Block, the fluids that it holds persist, so you won't lose any of your fluids.
 
+Every Fluid Storage Block has an option to void excess fluids.
+
 ## Types of Fluid Storage Blocks
 
 |Type|Max millibuckets|Max buckets|
