@@ -10,6 +10,8 @@ Every Storage Block has an option to void excess items.
 
 When breaking the Storage Block, the items that it holds persist, so you won't lose any of your items.
 
+The default access type is extract and insert mode, but, it can be toggled to only allow insertions or only extractions as well.
+
 ## Types of Storage Blocks
 
 |Type|Max items|
