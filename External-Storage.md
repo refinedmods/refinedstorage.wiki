@@ -8,6 +8,8 @@ There is also a whitelist and blocklist option to only allow or forbid some item
 
 Every External Storage has an option to void excess items.
 
+The default access type is extract and insert mode, but, it can be toggled to only allow insertions or only extractions as well.
+
 ## Integration
 
 The External Storage works with all inventories.
