@@ -1,8 +1,8 @@
 # Detector
 
-The Detector is a block that emits a redstone signal if an item with a given quantity is available in the system.
+The Detector is a block that emits a redstone signal if an item or fluid with a given quantity is available in the system.
 
-When no item is specified, the Detector will output based on the *total items stored*.
+When no item or fluid is specified, the Detector will output based on the *total items or fluids stored*.
 
 One can choose to emit redstone when the quantity is under, on or above the given amount.
 
