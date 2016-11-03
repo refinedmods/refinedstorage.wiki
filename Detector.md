@@ -2,6 +2,8 @@
 
 The Detector is a block that emits a redstone signal if an item with a given quantity is available in the system.
 
+When no item is specified, the Detector will output based on the *total items stored*.
+
 One can choose to emit redstone when the quantity is under, on or above the given amount.
 
 It is also possible to compare on NBT, damage or oredict while checking if the item is available.
