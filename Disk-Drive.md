@@ -9,3 +9,5 @@ A (negative or positive) priority can be chosen (where a higher priority gets hi
 There is also a whitelist and blacklist to only allow or forbid some items or fluids from entering the [Storage Disks](https://github.com/raoulvdberge/refinedstorage/wiki/Storage-Disk) or [Fluid Storage Disks](https://github.com/raoulvdberge/refinedstorage/wiki/Fluid-Storage-Disk) respectively.
 
 It is also possible to void excess items or fluids entering the disks.
+
+The default access type is extract and insert mode, but, it can be toggled to only allow insertions or only extractions as well.
