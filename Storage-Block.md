@@ -6,7 +6,7 @@ A (negative or positive) priority can be chosen (where a higher priority gets hi
 
 There is also a whitelist and blocklist option to only allow or forbid some items from entering the Storage Block.
 
-Every Storage Block has a option to void excess items.
+Every Storage Block has an option to void excess items.
 
 When breaking the Storage Block, the items that it holds persist, so you won't lose any of your items.
 
