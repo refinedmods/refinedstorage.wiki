@@ -9,3 +9,4 @@ The Destructor has the ability to only break certain blocks, with the whitelist 
 ## Applicable upgrades
 - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
 - [Fortune Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Fortune-Upgrade)
+- [Silk Touch Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Silk-Touch-Upgrade)
