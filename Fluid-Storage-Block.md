@@ -10,6 +10,8 @@ When breaking the Fluid Storage Block, the fluids that it holds persist, so you 
 
 Every Fluid Storage Block has an option to void excess fluids.
 
+The default access type is extract and insert mode, but, it can be toggled to only allow insertions or only extractions as well.
+
 ## Types of Fluid Storage Blocks
 
 |Type|Max millibuckets|Max buckets|
