@@ -6,6 +6,8 @@ A (negative or positive) priority can be chosen (where a higher priority gets hi
 
 There is also a whitelist and blocklist option to only allow or forbid some items from entering the inventory.
 
+Every External Storage has an option to void excess items.
+
 ## Integration
 
 The External Storage works with all inventories.
