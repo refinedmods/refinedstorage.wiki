@@ -42,6 +42,7 @@
 
 - [Processor](https://github.com/raoulvdberge/refinedstorage/wiki/Processor)
 - [Silicon](https://github.com/raoulvdberge/refinedstorage/wiki/Silicon)
+- [Wrench](https://github.com/raoulvdberge/refinedstorage/wiki/Wrench)
 - [Construction Core](https://github.com/raoulvdberge/refinedstorage/wiki/Construction-Core)
 - [Destruction Core](https://github.com/raoulvdberge/refinedstorage/wiki/Destruction-Core)
 - [Quartz Enriched Iron](https://github.com/raoulvdberge/refinedstorage/wiki/Quartz-Enriched-Iron)
@@ -60,4 +61,6 @@
   - [Speed Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Speed-Upgrade)
   - [Stack Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Stack-Upgrade)
   - [Crafting Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Crafting-Upgrade)
+  - [Fortune Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Fortune-Upgrade)
+  - [Silk Touch Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Silk-Touch-Upgrade)
   - [Interdimensional Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Interdimensional-Upgrade)
