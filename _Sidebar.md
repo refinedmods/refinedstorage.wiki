@@ -55,6 +55,8 @@
 - [Grid Filter](https://github.com/raoulvdberge/refinedstorage/wiki/Grid-Filter)
 - [Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Grid)
   - [Creative Wireless Grid](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Grid)
+- [Wireless Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Crafting-Monitor)
+  - [Creative Wireless Crafting Monitor](https://github.com/raoulvdberge/refinedstorage/wiki/Creative-Wireless-Crafting-Monitor)
 - [Network Card](https://github.com/raoulvdberge/refinedstorage/wiki/Network-Card)
 - [Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Upgrade)
   - [Range Upgrade](https://github.com/raoulvdberge/refinedstorage/wiki/Range-Upgrade)
