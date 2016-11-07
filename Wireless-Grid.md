@@ -15,7 +15,6 @@ Sometimes, the Wireless Grid doesn't open or stays gray. To enable it make sure 
 - There is at least 1 [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter) connected to the network
 - That you are in range of the [Wireless Transmitter](https://github.com/raoulvdberge/refinedstorage/wiki/Wireless-Transmitter)
 - The [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller) block is still in the world on the place where you bound it to
-- You are in the same dimension as your [Controller](https://github.com/raoulvdberge/refinedstorage/wiki/Controller)
 
 ## Energy Behavior
 
