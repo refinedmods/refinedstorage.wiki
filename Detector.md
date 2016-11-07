@@ -1,17 +1,19 @@
 # Detector
 
-The Detector is a block that emits a redstone signal if an item or fluid with a given quantity is available in the system.
-
-When no item or fluid is specified, the Detector will output based on the *total items or fluids stored*.
-
-One can choose to emit redstone when the quantity is under, on or above the given amount.
+The Detector is a block that emits a redstone signal if an item or fluid count matches a given amount.
 
 It is also possible to compare on NBT, damage or oredict while checking if the item is available.
 
-## Autocrafting detecting
+# Types of criteria
 
-The Detector can also detect if a crafting task for a certain item is running. Do this by setting the mode to "Emit signal when is autocrafting".
+|--------|----|
+|Criteria|Explanation|
+|--------|----|
+|<|Emits signal when lower then given amount|
+|>|Emits signal when higher then given amount|
+|=|Emits signal on given amount|
+|When autocrafting|Emits signal when the item is being autocrafted, amount is irrelevant here|
 
-When no item is specified, the Detector will output a redstone signal if ANY crafting task is running.
+When no item or fluid is specified, the criteria won't care about the item or fluid count of the specific item, but the item or fluid count of *all* the items or fluids in storage.
 
-When this mode is selected, the given quantity doesn't matter and is irrelevant.
+When no item or fluid is specified and the detector is in "Detect when autocrafting" mode, it'll detect if *any* task is autocrafting.
