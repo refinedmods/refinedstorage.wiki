@@ -6,9 +6,8 @@ It is also possible to compare on NBT, damage or oredict while checking if the i
 
 # Types of criteria
 
-|--------|----|
 |Criteria|Explanation|
-|--------|----|
+|--------|-----------|
 |<|Emits signal when lower then given amount|
 |>|Emits signal when higher then given amount|
 |=|Emits signal on given amount|
