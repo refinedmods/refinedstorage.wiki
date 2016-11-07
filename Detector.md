@@ -4,7 +4,7 @@ The Detector is a block that emits a redstone signal if an item or fluid count m
 
 It is also possible to compare on NBT, damage or oredict while checking if the item is available.
 
-# Types of criteria
+## Types of criteria
 
 |Criteria|Explanation|
 |--------|-----------|
@@ -16,3 +16,7 @@ It is also possible to compare on NBT, damage or oredict while checking if the i
 When no item or fluid is specified, the criteria won't care about the item or fluid count of the specific item, but the item or fluid count of *all* the items or fluids in storage.
 
 When no item or fluid is specified and the detector is in "Detect when autocrafting" mode, it'll detect if *any* task is autocrafting.
+
+## Amount in fluid mode
+
+Note that when the Detector is in fluid mode, the amount given should be in millibuckets. So if you want to check for 1 bucket of water, use 1000 and not 1.
